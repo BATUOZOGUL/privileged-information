@@ -1,0 +1,37 @@
+[project]
+name = "privileged-information"
+version = "1.0.0"
+description = "Learning Using Privileged Information on truck failures and game outcomes (bachelor's thesis)"
+readme = "README.md"
+authors = [{ name = "Batu Ozogul" }]
+requires-python = ">=3.11"
+dependencies = [
+  "imbalanced-learn>=0.13",
+  "joblib>=1.4",
+  "matplotlib>=3.9",
+  "numpy>=2.0",
+  "pandas>=2.2",
+  "scikit-learn>=1.6",
+  "xgboost>=2.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.9"]
+
+[project.scripts]
+privileged-information = "privileged_information.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "NPY", "SIM"]
+# The thesis used NumPy's legacy random generator. The same draws give the same figures.
+ignore = ["NPY002"]

@@ -1,0 +1,16 @@
+{
+  "baseline": 0.7758697746032455,
+  "kd": 0.7760690033578552,
+  "tpd": 0.7763112427763981,
+  "teacher_settings": {
+    "n_estimators": 300,
+    "max_depth": 5,
+    "learning_rate": 0.05
+  },
+  "student_settings": {
+    "n_estimators": 400,
+    "max_depth": 4,
+    "learning_rate": 0.03
+  },
+  "alpha": 0.2
+}

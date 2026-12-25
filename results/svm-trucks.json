@@ -1,0 +1,13 @@
+{
+  "standard": 0.6073627967076607,
+  "lupi": 0.6393170878912393,
+  "standard_settings": {
+    "epochs": 50,
+    "lambda_w": 0.01
+  },
+  "lupi_settings": {
+    "epochs": 20,
+    "lambda_w": 0.0005,
+    "lambda_star": 0.0005
+  }
+}
